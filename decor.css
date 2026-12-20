@@ -1,4 +1,4 @@
-:root {
+﻿:root {
     --bg-card: #ef4444;
     --bg-main: #090d16;
     --bg-surface: #131b2e;
@@ -17,13 +17,11 @@ html {
 
 body {
     background-color: #090d16;
-    /* Едва заметное синее свечение сверху за главным заголовком */
     background-image: radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.16), transparent 55%);
     color: #f8fafc;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Шапка сайта с эффектом матового стекла */
 .cherdak {
     position: sticky;
     top: 0;
@@ -43,7 +41,7 @@ body {
 }
 
 .logo-pc {
-    color: #a3e635; /* Сочный лаймовый акцент вместо тускло-зелёного */
+    color: #a3e635;
 }
 
 .orentirs {
@@ -82,7 +80,6 @@ body {
     box-shadow: 0 6px 18px var(--bg-card)
 }
 
-/* Первый экран */
 .titlename {
     display: flex;
     flex-direction: column;
@@ -96,7 +93,6 @@ body {
     font-weight: 800;
     line-height: 1.15;
     max-width: 780px;
-    /* Плавный градиент на главном заголовке */
     background: linear-gradient(180deg, #ffffff 0%, #94a3b8 100%);
     -webkit-background-clip: text;
     background-clip: text;
@@ -130,7 +126,6 @@ body {
     box-shadow: 0 8px 20px var(--bg-card);
 }
 
-/* Заголовки разделов */
 .name-panel,
 .name-of-fact {
     display: flex;
@@ -150,7 +145,6 @@ body {
     color: #f8fafc;
 }
 
-/* Тёмные премиальные карточки услуг вместо сплошных синих */
 .panels {
     display: flex;
     justify-content: center;
@@ -204,7 +198,6 @@ body {
     margin-bottom: 6px;
 }
 
-/* Цена выделена ярким акцентом на тёмной карточке */
 .price-sb,
 .price-upg,
 .price-cl,
@@ -217,7 +210,6 @@ body {
     border-top: 1px solid rgba(255, 255, 255, 0.07);
 }
 
-/* Блок преимуществ с цветной полоской слева */
 .about-us-panels {
     display: flex;
     justify-content: center;
@@ -243,7 +235,6 @@ body {
     line-height: 1.5;
 }
 
-/* Форма заявки */
 .zayavrka-all {
     padding: 80px 20px;
 }
@@ -324,7 +315,6 @@ body {
     box-shadow: 0 10px 22px #e63a3a;
 }
 
-/* Подвал сайта */
 .footer-name {
     color: #a3e635;
 }
